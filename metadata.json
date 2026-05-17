@@ -1,0 +1,8 @@
+{
+  "name": "Driver Dash",
+  "description": "A web application for delivery drivers featuring real-time map tracking and an order management dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
